@@ -25,7 +25,7 @@ EPISODES = {
     "ep1": [
         dict(src="ep1-a-confession", t=(2.55, 8.65), ov=[("ep1-intro", 0.0), ("ep1-notreal", 1.65)],
              sfx=[("thock", 0.05), ("pop", 1.7)]),
-        dict(src="ep1-b-alan-v4", t=(0.70, 9.00), ov=[("ep1-plan", 0.2)], ins=[(8.35, 1.65, 0.9)],
+        dict(src="ep1-b-builder-v4", t=(0.70, 9.00), ov=[("ep1-plan", 0.2)], ins=[(8.35, 1.65, 0.9)],
              cut=("Workflow.mp4", 2.55),
              sfx=[("thock", 0.2), ("whoosh", 2.4)] + [(f"ding{i + 1}", 2.55 + t) for i, t in enumerate(WF_STEPS)]),
         dict(src="ep1-c-hawker-v2", t=(1.45, 9.60), ov=[("ep1-ticks", 0.95)],

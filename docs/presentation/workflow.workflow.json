@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "How Alan Built the Kampung Futurist",
+    "title": "How AI Priest Built the Kampung Futurist",
     "locale": "en",
     "quality_profile": "showcase",
     "animation": "trace",
@@ -15,7 +15,7 @@
           "plan",
           "persona"
         ],
-        "note": "One brief in plan mode: Claude Code interviews Alan, then writes Marcus's persona and script."
+        "note": "One brief in plan mode: Claude Code interviews AI Priest, then writes Marcus's persona and script."
       },
       {
         "id": "make",
@@ -29,7 +29,7 @@
           "graphics",
           "edit"
         ],
-        "note": "Claude Code drives Google Flow in the browser, Alan approves credits, and local tools cut and score the film."
+        "note": "Claude Code drives Google Flow in the browser, AI Priest approves credits, and local tools cut and score the film."
       },
       {
         "id": "refine",
@@ -41,14 +41,14 @@
           "approve",
           "ship"
         ],
-        "note": "Whisper and frame checks catch errors; Alan's timestamped notes trigger re-shoots until it ships."
+        "note": "Whisper and frame checks catch errors; AI Priest's timestamped notes trigger re-shoots until it ships."
       }
     ]
   },
   "lanes": [
     {
       "id": "human",
-      "label": "Alan"
+      "label": "AI Priest"
     },
     {
       "id": "claude",

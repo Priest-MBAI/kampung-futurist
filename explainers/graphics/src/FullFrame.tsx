@@ -22,13 +22,13 @@ const Brand: React.FC<{ label: string }> = ({ label }) => (
   </div>
 );
 
-// EP1: Alan's workflow. Each step lights up at stepTimes[i] (seconds), where edit.py also fires a ding.
+// EP1: AI Priest's workflow. Each step lights up at stepTimes[i] (seconds), where edit.py also fires a ding.
 export type WorkflowProps = { seconds: number; stepTimes: number[] };
 export const Workflow: React.FC<WorkflowProps> = ({ stepTimes }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const steps: [string, string, string][] = [
-    ["PLAN", "Alan typed one prompt into Claude Code", C.cream],
+    ["PLAN", "AI Priest typed one prompt into Claude Code", C.cream],
     ["INTERVIEW", "Claude Code asked him 7 questions", C.cream],
     ["PERSONA", "it wrote my look, voice & hook", C.olive],
     ["CHARACTER", "built my face & voice in Flow", C.olive],
@@ -41,7 +41,7 @@ export const Workflow: React.FC<WorkflowProps> = ({ stepTimes }) => {
   const head = spring({ frame: f, fps, config: { damping: 14 } });
   return (
     <Backdrop>
-      <Brand label="EP1 · how Alan built me" />
+      <Brand label="EP1 · how AI Priest built me" />
       <div style={{ position: "absolute", top: 150, left: 90, fontFamily: sans, fontWeight: 900, fontSize: 84, color: C.white,
         opacity: head, transform: `translateY(${(1 - head) * 30}px)` }}>
         One plan → <span style={{ color: C.claude }}>Claude Code</span> did the rest
@@ -68,7 +68,7 @@ export const Workflow: React.FC<WorkflowProps> = ({ stepTimes }) => {
       </div>
       <div style={{ position: "absolute", bottom: 80, left: 90, display: "flex", gap: 18, alignItems: "center",
         opacity: interpolate(f, [at(steps.length - 1) + 4, at(steps.length - 1) + 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
-        <span style={{ fontFamily: sans, fontWeight: 800, fontSize: 40, color: C.white }}>Alan: the plan &amp; approvals</span>
+        <span style={{ fontFamily: sans, fontWeight: 800, fontSize: 40, color: C.white }}>AI Priest: the plan &amp; approvals</span>
         <span style={{ fontFamily: sans, fontWeight: 800, fontSize: 40, color: C.mute }}>·</span>
         <span style={{ fontFamily: sans, fontWeight: 800, fontSize: 40, color: C.claude }}>Claude Code: everything else</span>
       </div>

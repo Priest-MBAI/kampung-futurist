@@ -1,5 +1,5 @@
 {
- "ep1-intro":  {"kind":"intro","title":"How Alan built me","kicker":"EP1 · Claude Code vs Claude Chat","seconds":3.2},
+ "ep1-intro":  {"kind":"intro","title":"How AI Priest built me","kicker":"EP1 · Claude Code vs Claude Chat","seconds":3.2},
  "ep1-notreal":{"kind":"pop","title":"NOT REAL","kicker":"Claude Code ≠ Claude Chat","seconds":3},
  "ep1-plan":   {"kind":"lower","kicker":"Step 1","title":"Start with a plan","seconds":2.35,"x":1430,"y":330},
  "ep1-ticks":  {"kind":"ticks","kicker":"Claude Code, on its own:","items":["drove the browser","made the scenes","edited the video"],"times":[0.28,1.5,3.04],"side":"left","valign":"bottom","seconds":5.0},
